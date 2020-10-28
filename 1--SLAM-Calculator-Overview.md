@@ -1,6 +1,4 @@
-## TABLE OF CONTENTS
-
-### &nbsp; [1&nbsp;&nbsp;&nbsp; SLAM CALCULATOR OVERVIEW](#section1)
+## <a name="section1">1&nbsp;&nbsp;&nbsp;&#8239; SLAM CALCULATOR OVERVIEW</a>
 
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [1.1 &nbsp;&nbsp;&#8239; Query Open Topography for DEM File](#section1.1)
 
@@ -41,8 +39,6 @@
 ##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [1.6.2 &nbsp;&nbsp; Physical Map using Stamen and OpenStreetMap](#section1.6.2)
 ##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [1.6.3 &nbsp;&nbsp; Multiple Solutions - Elevation Map](#section1.6.3)
 ##### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [1.6.4 &nbsp;&nbsp; Multiple Solutions - Physical Map](#section1.6.4)
-
-## <a name="section1">1&nbsp;&nbsp;&nbsp;&#8239; SLAM CALCULATOR OVERVIEW</a>
 
 ### <a name="section1.1">1.1&nbsp;&nbsp;&#8239; Query Open Topography for DEM File</a>
 
