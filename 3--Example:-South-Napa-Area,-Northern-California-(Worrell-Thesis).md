@@ -1,4 +1,4 @@
-### &nbsp; [3&nbsp;&nbsp;&nbsp; SOUTH NAPA AREA, NORTHERN CALIFORNIA - WORRELL THESIS](#section3)  
+## <a name="section3">3&nbsp;&nbsp;&nbsp;&#8239; SOUTH NAPA AREA, NORTHERN CALIFORNIA - WORRELL THESIS</a>
 
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.1 &nbsp;&nbsp;&#8239; 2014 Magnitude 3.9 Earthquake](#section3.1)
 
@@ -7,8 +7,6 @@
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.3 &nbsp;&nbsp; 2014 Magnitude 3.6 Earthquake](#section3.3)
 
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [3.4 &nbsp;&nbsp; Combined Solutions](#section3.4)
-
-## <a name="section3">3&nbsp;&nbsp;&nbsp;&#8239; SOUTH NAPA AREA, NORTHERN CALIFORNIA - WORRELL THESIS</a>
 
 #### Import the Slam Calculator Package
 
