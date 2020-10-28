@@ -1,4 +1,4 @@
-![image](https://github.com/The-Geology-Guy/SLAM/images/overview_1.png)
+![](https://github.com/The-Geology-Guy/SLAM/blob/main/images/overview_1.png)
 
 ## TABLE OF CONTENTS
 
