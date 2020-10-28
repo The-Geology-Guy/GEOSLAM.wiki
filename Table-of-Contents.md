@@ -146,7 +146,7 @@ events_1983 = data.event_query(start_time='1983-07-02', end_time='1983-07-04', m
 Downloaded Regional Earthquake Data in 0.6760 seconds
 ``` 
 
-![image](images/overview_1.png)
+![image](https://github.com/The-Geology-Guy/SLAM/images/overview_1.png)
 
 ### <a name="section1.3.2">1.3.2&nbsp;&nbsp; Get Individual Focal Data</a>
 
