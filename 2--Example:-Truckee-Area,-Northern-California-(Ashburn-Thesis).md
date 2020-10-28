@@ -1,4 +1,4 @@
-### &nbsp; [2&nbsp;&nbsp;&nbsp; TRUCKEE AREA, NORTHERN CALIFORNIA - ASHBURN THESIS](#section2)
+## <a name="section2">2&nbsp;&nbsp;&nbsp;&#8239; TRUCKEE AREA, NORTHERN CALIFORNIA - ASHBURN THESIS</a>
 
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [2.1 &nbsp;&nbsp;&#8239; 1966 Magnitude 6.0 Earthquake](#section2.1)
 
@@ -8,7 +8,7 @@
 
 #### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; [2.4 &nbsp;&nbsp; Combined Solutions](#section2.4)
 
-## <a name="section2">2&nbsp;&nbsp;&nbsp;&#8239; TRUCKEE AREA, NORTHERN CALIFORNIA - ASHBURN THESIS</a>
+
 
 #### Import the Slam Calculator Package
 
