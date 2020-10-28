@@ -152,7 +152,7 @@ maps.elevation_map(middle_road=swaths_2014.middle_road, swaths_shade=swaths_shad
                    strike=eq1_2014.np1_strike, dip=eq1_2014.np1_dip, rake=eq1_2014.np1_rake, title='A1')
 ```
 
-<p align="center"><img src="https://github.com/The-Geology-Guy/SLAM/blob/main/napa_elev_2014a.png"/></p>
+<p align="center"><img src="https://github.com/The-Geology-Guy/SLAM/blob/main/images/napa_elev_2014a.png"/></p>
 
 ``` python
 maps.physical_map(middle_road=swaths_2014.middle_road, swaths_shade=swaths_shade_2014, 
